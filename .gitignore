@@ -1,0 +1,31 @@
+# Local runtime / verification outputs & secrets
+*.local.json
+*.local.md
+*.local.txt
+cookie.txt*
+.env
+.env.*
+*secret*
+*token*
+*.sqlite3
+*.db
+
+# Python & Node artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+
+# Compiled AGX binaries
+bin/agx
+bin/agx.sh
+agx-upstream/
+
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
