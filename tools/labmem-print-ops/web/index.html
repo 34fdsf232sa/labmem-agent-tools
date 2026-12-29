@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="void">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>初音重工 · 3D列印排程與狀態監控</title>
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('labmem_print_ops_theme');
+        if (t === 'paper' || t === 'void') {
+          document.documentElement.setAttribute('data-theme', t);
+        }
+      } catch (_) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <noscript>此控制台需要啟用 JavaScript；也可在飛書群組輸入 /print status 查詢機台狀態。</noscript>
+  <div id="hud-shell" class="hud-shell">
+    <header id="hud-topbar" class="hud-topbar" aria-label="初音重工 3D列印全域狀態列"></header>
+    <div id="heartbeat-strip" class="heartbeat-strip" aria-hidden="true"></div>
+    <div id="toast-rail" class="toast-rail" aria-live="polite"></div>
+
+    <div class="adaptive-body">
+      <nav id="nav-rail" class="indexed-nav-rail" aria-label="功能導航欄"></nav>
+      <main id="hud-workspace" class="hud-workspace" data-active-tab="01">
+        <div class="hud-bento-top">
+          <section id="module-01" class="hud-panel panel-printers" data-module="01"></section>
+          <section id="module-02" class="hud-panel panel-queue" data-module="02"></section>
+          <aside class="hud-right-rail">
+            <section id="module-03" class="hud-panel panel-kpi" data-module="03"></section>
+            <section id="module-04" class="hud-panel panel-matrix" data-module="04"></section>
+            <section id="module-05" class="hud-panel panel-thermal" data-module="05"></section>
+            <section id="module-07" class="hud-panel panel-vault" data-module="07"></section>
+          </aside>
+        </div>
+        <section id="module-06" class="hud-panel panel-bottom-strip" data-module="06"></section>
+      </main>
+    </div>
+
+    <footer id="hud-footer" class="hud-footer" aria-label="身分與連線底欄"></footer>
+    <nav id="indexed-dock" class="indexed-dock" aria-label="底部功能導航"></nav>
+    <div id="modal-root" class="modal-root" hidden></div>
+  </div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

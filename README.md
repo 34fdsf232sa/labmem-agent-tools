@@ -6,7 +6,7 @@
 
 | 目录 | 用途 | 当前包含 |
 | --- | --- | --- |
-| `tools/` | 独立 CLI / 网关补丁与平台增强工具包 | [`tools/agx-windows-kit/`](tools/agx-windows-kit/README.md) — 基于上游 `xsser/agx` 的 Windows 修复、150 次本地工具额度策略、网关限流/端口锁、长历史注意力和有界流内存补丁集 |
+| `tools/` | 独立 CLI / 网关补丁与平台增强工具包 | [`tools/agx-windows-kit/`](tools/agx-windows-kit/README.md)（基于上游 `xsser/agx` 的 Windows 补丁集）、[`tools/labmem-print-ops/`](tools/labmem-print-ops/README.md)（三机 3D 打印排单与状态同步看板、多材料耗材库、Bambu 遥测采集桥、RBAC 工单与飞书联动） |
 | `mcp/` | 本地 stdio MCP Server | [`mcp/photoshop-mcp/`](mcp/photoshop-mcp/README.md)（Photoshop 2025 COM 自动化）、[`mcp/merch-tools-mcp/`](mcp/merch-tools-mcp/README.md)（周边刀版、配色导出、印前检飞与素材检索） |
 | `skills/` | 可复用 Agent Skills 与配套脚本 | [`skills/colab-auto-build/`](skills/colab-auto-build/SKILL.md)（Colab CDP 远程编译/GPU 构建流）、[`skills/product-render-and-print/`](skills/product-render-and-print/README.md)（STEP → GLB / Blender 渲染 / 切片自动化） |
 | `scripts/` | 跨项目通用 Agent 运维与辅助脚本 | [`scripts/README.md`](scripts/README.md) |

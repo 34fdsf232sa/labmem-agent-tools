@@ -1,0 +1,209 @@
+{
+  "state_dir": "./state",
+  "dashboard_url": "http://127.0.0.1:18792",
+  "internal_api_url": "",
+  "remote_api_url": "",
+  "api_token": "",
+  "auth": {
+    "enabled": false,
+    "passcode": "",
+    "api_token": "",
+    "session_secret": "",
+    "session_ttl_seconds": 2592000
+  },
+  "group_chat_id": "oc_example_lab_group_01",
+  "feishu_webhook_url": "",
+  "openclaw_config_path": "",
+  "bambu_status_path": "",
+  "bambu_fleet_path": "",
+  "sentinel_core_url": "",
+  "sentinel_records_path": "",
+  "bambu_default_printer_id": "P1S",
+  "device_id_map": {},
+  "allowed_asset_roots": [
+    "./assets"
+  ],
+  "printers": [
+    {
+      "printer_id": "P1S",
+      "name": "Bambu Lab P1S 0.4 nozzle",
+      "model": "P1S",
+      "default_material": "ABS",
+      "active_material": "ABS",
+      "filament_subtype": "Bambu ABS",
+      "active_color": "Matte Charcoal",
+      "active_color_hex": "#26292e",
+      "active_filament_source": "manual",
+      "nozzle_mm": 0.4,
+      "build_volume_mm": "256x256x250",
+      "exclusion_zone": "cutter keepout [0..18, 0..28] / conservative [0..22, 0..32]",
+      "bambu_device_id": "",
+      "lan_ip": "",
+      "ams_slots": []
+    },
+    {
+      "printer_id": "H2S",
+      "name": "Bambu Lab H2S 0.4 nozzle",
+      "model": "H2S",
+      "default_material": "PETG",
+      "active_material": "PETG",
+      "filament_subtype": "Bambu PETG Basic",
+      "active_color": "Signal Blue",
+      "active_color_hex": "#2563eb",
+      "active_filament_source": "manual",
+      "nozzle_mm": 0.4,
+      "build_volume_mm": "340x320x340",
+      "exclusion_zone": "wrapping_exclude_area [172.3..232.5, 302..322]",
+      "bambu_device_id": "",
+      "lan_ip": "",
+      "ams_slots": []
+    },
+    {
+      "printer_id": "A1",
+      "name": "Bambu Lab A1 0.4 nozzle",
+      "model": "A1",
+      "default_material": "PETG-HF",
+      "active_material": "PETG-HF",
+      "filament_subtype": "Bambu PETG HF",
+      "active_color": "Lab White",
+      "active_color_hex": "#e2e8f0",
+      "active_filament_source": "manual",
+      "nozzle_mm": 0.4,
+      "build_volume_mm": "256x256x256",
+      "exclusion_zone": "head_wrap_detect_zone [226..256, 224..256]",
+      "bambu_device_id": "",
+      "lan_ip": "",
+      "ams_slots": []
+    }
+  ],
+  "spools": [
+    {
+      "spool_id": "SPL-ABS-01",
+      "material_type": "ABS",
+      "filament_subtype": "Bambu ABS",
+      "brand": "Bambu Lab",
+      "color": "Matte Charcoal",
+      "color_hex": "#26292e",
+      "initial_grams": 1000,
+      "remaining_grams": 1000,
+      "low_threshold_grams": 200,
+      "status": "mounted",
+      "mounted_printer_id": "P1S",
+      "location": "车间烘干柜 A-01 / P1S 外挂"
+    },
+    {
+      "spool_id": "SPL-PETG-01",
+      "material_type": "PETG",
+      "filament_subtype": "Bambu PETG Basic",
+      "brand": "Bambu Lab",
+      "color": "Signal Blue",
+      "color_hex": "#2563eb",
+      "initial_grams": 1000,
+      "remaining_grams": 1000,
+      "low_threshold_grams": 200,
+      "status": "mounted",
+      "mounted_printer_id": "H2S",
+      "location": "车间烘干柜 A-02 / H2S 供料"
+    },
+    {
+      "spool_id": "SPL-PETGHF-01",
+      "material_type": "PETG-HF",
+      "filament_subtype": "Bambu PETG HF",
+      "brand": "Bambu Lab",
+      "color": "Lab White",
+      "color_hex": "#e2e8f0",
+      "initial_grams": 1000,
+      "remaining_grams": 1000,
+      "low_threshold_grams": 200,
+      "status": "mounted",
+      "mounted_printer_id": "A1",
+      "location": "A1 AMS Lite-1"
+    },
+    {
+      "spool_id": "SPL-PLACF-01",
+      "material_type": "PLA-CF",
+      "filament_subtype": "Bambu PLA-CF",
+      "brand": "Bambu Lab",
+      "color": "Lava Black",
+      "color_hex": "#334155",
+      "initial_grams": 1000,
+      "remaining_grams": 820,
+      "low_threshold_grams": 200,
+      "status": "in_stock",
+      "mounted_printer_id": null,
+      "location": "耗材架 B-01"
+    },
+    {
+      "spool_id": "SPL-PACF-01",
+      "material_type": "PA-CF",
+      "filament_subtype": "Bambu PAHT-CF",
+      "brand": "Bambu Lab",
+      "color": "Carbon Dark",
+      "color_hex": "#1e293b",
+      "initial_grams": 1000,
+      "remaining_grams": 650,
+      "low_threshold_grams": 200,
+      "status": "drying",
+      "mounted_printer_id": null,
+      "location": "高温烘箱 70°C"
+    },
+    {
+      "spool_id": "SPL-TPU95A-01",
+      "material_type": "TPU 95A",
+      "filament_subtype": "Bambu TPU 95A HF",
+      "brand": "Bambu Lab",
+      "color": "Safety Amber",
+      "color_hex": "#f59e0b",
+      "initial_grams": 1000,
+      "remaining_grams": 900,
+      "low_threshold_grams": 200,
+      "status": "in_stock",
+      "mounted_printer_id": null,
+      "location": "耗材架 B-03"
+    }
+  ],
+  "members": [
+    {
+      "feishu_id": "ou_example_admin_01",
+      "display_name": "实验室管理员",
+      "roles": ["admin", "captain"],
+      "tags": ["管理", "打印"],
+      "active": true
+    },
+    {
+      "feishu_id": "ou_example_captain_01",
+      "display_name": "战队队长",
+      "roles": ["captain"],
+      "tags": ["统筹"],
+      "active": true
+    },
+    {
+      "feishu_id": "ou_example_mech_lead_01",
+      "display_name": "机械组长",
+      "roles": ["mech_lead", "mech"],
+      "tags": ["机械", "打印"],
+      "active": true
+    },
+    {
+      "feishu_id": "ou_example_mech_01",
+      "display_name": "机械打印员",
+      "roles": ["mech"],
+      "tags": ["机械", "打印"],
+      "active": true
+    },
+    {
+      "feishu_id": "ou_example_keeper_01",
+      "display_name": "值班清台员",
+      "roles": ["keeper"],
+      "tags": ["换盘"],
+      "active": true
+    },
+    {
+      "feishu_id": "ou_example_viewer_01",
+      "display_name": "只读观察员",
+      "roles": ["viewer"],
+      "tags": ["旁观"],
+      "active": true
+    }
+  ]
+}

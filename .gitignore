@@ -19,10 +19,13 @@ __pycache__/
 venv/
 node_modules/
 
-# Compiled AGX binaries
+# Compiled binaries & build artifacts
 bin/agx
 bin/agx.sh
 agx-upstream/
+*.exe
+*.obj
+*.pdb
 
 # OS & Editor junk
 .DS_Store
