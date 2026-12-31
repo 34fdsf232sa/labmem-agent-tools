@@ -1,0 +1,10 @@
+{
+  "name": "@labmem/print-ops-openclaw-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Feishu bot slash commands (/print) and CardKit 2.0 interactive callbacks for LabMem Print Ops",
+  "scripts": {
+    "test": "node --test index.test.mjs"
+  }
+}

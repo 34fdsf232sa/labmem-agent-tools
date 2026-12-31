@@ -1,0 +1,20 @@
+{
+  "id": "labmem-print-ops",
+  "name": "LabMem Print Ops",
+  "description": "Feishu bot /print commands and CardKit 2.0 interactive callbacks for 3D printer fleet dispatch, unlocked filament switching, consumables, and RBAC work orders.",
+  "version": "0.1.0",
+  "activation": { "onStartup": true },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "enabled": { "type": "boolean" },
+      "pythonPath": { "type": "string" },
+      "scriptPath": { "type": "string" },
+      "configPath": { "type": "string" },
+      "groupChatId": { "type": "string" },
+      "dashboardUrl": { "type": "string" },
+      "timeoutMs": { "type": "integer", "minimum": 1000, "maximum": 120000 }
+    }
+  }
+}

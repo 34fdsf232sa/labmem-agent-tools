@@ -23,6 +23,7 @@
   - `feishu_mobile.py`：同步飛書群聊專屬行動版雲文件看板。
   - `print_ops.py feishu sync-menu`：一鍵同步飛書群聊二級菜單（`?tab=01..05`）。
   - `print_ops.py` 支援透過 `remote_api_url` + `api_token` 將 OpenClaw CLI 指令遠端轉發至公網 HTTPS 控制台。
+  - `openclaw-extension/`：OpenClaw 飛書群聊 `/print` 指令與 CardKit 2.0 按鈕回調插件（脫敏可配置版，支援環境變數 `LABMEM_PRINT_OPS_*` 或插件設定注入）。
 
 ## 目錄結構
 
@@ -58,6 +59,12 @@ tools/labmem-print-ops/
 │           ├── module_metrics.js # 03 點陣 KPI / 04 良品矩陣 / 05 熱控條 / 07 耗材庫
 │           ├── module_bottom.js  # 06 互動式溫度曲線、工單、RBAC 與消耗紀錄
 │           └── modals.js         # 結構化任務詳情與各類操作彈窗
+├── openclaw-extension/           # OpenClaw 飛書 /print 指令與 CardKit 2.0 回調插件（脫敏版）
+│   ├── openclaw.plugin.json      # 插件宣告與設定 Schema
+│   ├── package.json              # ES Module 套件與測試腳本
+│   ├── index.js                  # 回調與 /print 指令註冊入口
+│   ├── logic.js                  # 指令解析、回覆格式化與 CLI 呼叫（無硬編碼私密值）
+│   └── index.test.mjs            # Node 內建單元測試
 └── tests/
     ├── test_print_ops.py         # 單元、RBAC、遙測防護、Auth/ETag/SSE 與遠端 CLI 測試
     └── test_feishu_progress.py   # 多機增量與飛書雙看板進度同步測試
@@ -68,6 +75,7 @@ tools/labmem-print-ops/
 ```powershell
 # 1. 執行全套後端、Bridge、飛書同步與 HTTP/SSE 測試
 python -m unittest discover -s tools/labmem-print-ops/tests -v
+node --test tools/labmem-print-ops/openclaw-extension/index.test.mjs
 
 # 2. 啟動控制台服務（預設 127.0.0.1:18792）
 python tools/labmem-print-ops/print_ops.py --config config.local.json serve --host 127.0.0.1 --port 18792
